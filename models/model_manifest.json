@@ -1,0 +1,30 @@
+{
+  "model_name": "openai/clip-vit-base-patch32",
+  "architecture": "CLIP ViT-B/32",
+  "projection_dimension": 512,
+  "image_size": 224,
+  "local_source_used": "/home/tahiti/Forensics/models/clip_vit_base_patch32",
+  "weights_in_repository": false,
+  "files_observed": [
+    {
+      "name": "config.json",
+      "size_bytes": 4186,
+      "redistributed": false
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size_bytes": 316,
+      "redistributed": false
+    },
+    {
+      "name": "tokenizer.json",
+      "size_bytes": 2224041,
+      "redistributed": false
+    },
+    {
+      "name": "pytorch_model.bin",
+      "size_bytes": 605247071,
+      "redistributed": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+task,fold,n_train,n_test,group_overlap,caption_overlap,image_overlap
+verite_shared_v2,0,800,201,0,0,0
+verite_shared_v2,1,802,199,0,0,0
+verite_shared_v2,2,800,201,0,0,0
+verite_shared_v2,3,800,201,0,0,0
+verite_shared_v2,4,802,199,0,0,0

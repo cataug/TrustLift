@@ -1,0 +1,8 @@
+{
+  "cf_augmentation": 40,
+  "risk_baseline": 50,
+  "gate_model": 30,
+  "gate_ablation": 40,
+  "averimatec_audit": 20,
+  "total": 180
+}

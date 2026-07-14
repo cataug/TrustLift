@@ -1,0 +1,5 @@
+figure,cases,description
+01_averimatec_false_reassurance_atlas,6,Top AVerImaTeC false-reassurance cases with local images
+02_averimatec_caught_vs_missed,6,AVerImaTeC confidence-based selective audit
+03_verite_gate_caught_vs_missed,6,VERITE 3-way logistic harm-gate examples
+04_verite_counterfactual_probability_shifts,6,Original vs hard/random image-swap probability shifts

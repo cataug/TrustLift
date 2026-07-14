@@ -1,0 +1,43 @@
+
+*~
+*.7z
+# Archives
+*.bin
+/cache/
+*.ckpt
+/data/
+/downloads/
+.DS_Store
+/external/
+# Feature and model caches
+# Heavy model files
+.idea/
+.mypy_cache/
+*.npy
+*.npz
+*.onnx
+*.pt
+*.pth
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Python environments and caches
+# Raw datasets and third-party downloads
+/remote:            path: manifests/averimatec_manifest.csv:112        
+/remote:            path: manifests/averimatec_manifest.csv:1218        
+/remote:            path: manifests/averimatec_manifest.csv:429        
+*.safetensors
+*.swp
+*.tar
+*.tar.gz
+*.temp
+# Temporary and editor files
+*.tgz
+Thumbs.db
+*.tmp
+**/.venv*/
+**/.venv/
+/.venv*/
+/.venv/
+.vscode/
+*.zip

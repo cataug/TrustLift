@@ -1,0 +1,62 @@
+{
+  "project_root": "/home/tahiti/TrustLift",
+  "AVerImaTeC": {
+    "manifest": "/home/tahiti/TrustLift/manifests/averimatec_manifest.csv",
+    "rows": 1297,
+    "splits": {
+      "train": {
+        "json": "/home/tahiti/TrustLift/data/AVerImaTeC/raw/train.json",
+        "rows": 793,
+        "labels": {
+          "Refuted": 756,
+          "Not Enough Evidence": 18,
+          "Supported": 13,
+          "Conflicting Evidence/Cherrypicking": 6
+        },
+        "resolved_image_references": 2953,
+        "missing_image_references": 22
+      },
+      "val": {
+        "json": "/home/tahiti/TrustLift/data/AVerImaTeC/raw/val.json",
+        "rows": 152,
+        "labels": {
+          "Refuted": 141,
+          "Not Enough Evidence": 6,
+          "Supported": 4,
+          "Conflicting Evidence/Cherrypicking": 1
+        },
+        "resolved_image_references": 504,
+        "missing_image_references": 8
+      },
+      "test": {
+        "json": "/home/tahiti/TrustLift/data/AVerImaTeC/extracted/test_data/test.json",
+        "rows": 352,
+        "labels": {
+          "": 352
+        },
+        "resolved_image_references": 486,
+        "missing_image_references": 0
+      }
+    },
+    "indexed_unique_image_names": 3943,
+    "indexed_image_files": 3943
+  },
+  "VERITE": {
+    "manifest": "/home/tahiti/TrustLift/manifests/verite_manifest.csv",
+    "rows": 1001,
+    "labels": {
+      "true": 338,
+      "miscaptioned": 338,
+      "out-of-context": 325
+    },
+    "image_embedding_shape": [
+      1001,
+      768
+    ],
+    "text_embedding_shape": [
+      1001,
+      768
+    ],
+    "row_count_match": true
+  }
+}

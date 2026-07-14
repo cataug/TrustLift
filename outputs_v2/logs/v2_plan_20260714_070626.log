@@ -1,0 +1,9 @@
+[2026-07-14 07:06:27] Command=plan root=/home/tahiti/TrustLift device=CPU threads=4 protocol=TrustLift-CF-Select-v2
+stage
+averimatec_audit    20
+cf_augmentation     40
+gate_ablation       40
+gate_model          30
+risk_baseline       50
+
+Total: 180

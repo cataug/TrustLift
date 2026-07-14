@@ -1,0 +1,6 @@
+task,fold,n_train,n_test,group_overlap
+averimatec_audit_v2,0,756,189,0
+averimatec_audit_v2,1,756,189,0
+averimatec_audit_v2,2,756,189,0
+averimatec_audit_v2,3,756,189,0
+averimatec_audit_v2,4,756,189,0

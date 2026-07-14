@@ -1,0 +1,64 @@
+[2026-07-14 06:46:19] Command=preflight root=/home/tahiti/TrustLift device=CPU threads=4 protocol=corrected_v2
+==============================================================================
+TRUSTLIFT PREFLIGHT
+==============================================================================
+[OK] Project root: /home/tahiti/TrustLift
+[OK] AVerImaTeC manifest: /home/tahiti/TrustLift/manifests/averimatec_manifest.csv
+[OK] VERITE manifest: /home/tahiti/TrustLift/manifests/verite_manifest.csv
+[OK] CLIP model: /home/tahiti/Forensics/models/clip_vit_base_patch32
+[OK] Configured Python: /home/tahiti/Malashin_Projects/.venv_a100/bin/python
+[OK] VERITE VERITE_clip_image_embeddings_ViTL14.npy: /home/tahiti/TrustLift/external/image-text-verification/VERITE/VERITE_clip_image_embeddings_ViTL14.npy
+[OK] VERITE VERITE_clip_text_embeddings_ViTL14.npy: /home/tahiti/TrustLift/external/image-text-verification/VERITE/VERITE_clip_text_embeddings_ViTL14.npy
+[OK] VERITE VERITE.csv: /home/tahiti/TrustLift/external/image-text-verification/VERITE/VERITE.csv
+
+Packages in active Python:
+  numpy: 1.26.4
+  pandas: 2.2.3
+  sklearn: 1.5.2
+  torch: 2.6.0+cu124
+  transformers: 4.46.3
+  PIL: 11.3.0
+
+CPU controls:
+  CUDA_VISIBLE_DEVICES=
+  OMP_NUM_THREADS=4
+  MKL_NUM_THREADS=4
+  OPENBLAS_NUM_THREADS=4
+  NUMEXPR_NUM_THREADS=4
+
+Final preflight status: OK
+[2026-07-14 06:46:22] Command=plan root=/home/tahiti/TrustLift device=CPU threads=4 protocol=corrected_v2
+[2026-07-14 06:46:22] Saved 181-run plan to /home/tahiti/TrustLift/outputs_corrected/run_plan_181_corrected.csv
+stage
+ablation              50
+counterfactual        40
+feature_extraction     1
+main                  90
+
+Total: 181
+[2026-07-14 06:46:23] Command=run root=/home/tahiti/TrustLift device=CPU threads=4 protocol=corrected_v2
+[2026-07-14 06:46:23] Saved 181-run plan to /home/tahiti/TrustLift/outputs_corrected/run_plan_181_corrected.csv
+[2026-07-14 06:47:17] CORRECTED Task=verite_3way fold=1/5 train=800 test=201
+[2026-07-14 06:47:29] CORRECTED Task=verite_3way fold=2/5 train=802 test=199
+[2026-07-14 06:47:40] CORRECTED Task=verite_3way fold=3/5 train=800 test=201
+[2026-07-14 06:47:50] CORRECTED Task=verite_3way fold=4/5 train=800 test=201
+[2026-07-14 06:48:01] CORRECTED Task=verite_3way fold=5/5 train=802 test=199
+[2026-07-14 06:48:13] CORRECTED Task=verite_binary fold=1/5 train=800 test=201
+[2026-07-14 06:48:26] CORRECTED Task=verite_binary fold=2/5 train=802 test=199
+[2026-07-14 06:48:39] CORRECTED Task=verite_binary fold=3/5 train=800 test=201
+[2026-07-14 06:48:52] CORRECTED Task=verite_binary fold=4/5 train=800 test=201
+[2026-07-14 06:49:05] CORRECTED Task=verite_binary fold=5/5 train=802 test=199
+[2026-07-14 06:49:18] CORRECTED Task=averimatec_binary fold=1/5 train=756 test=189
+[2026-07-14 06:49:47] CORRECTED Task=averimatec_binary fold=2/5 train=756 test=189
+[2026-07-14 06:50:18] CORRECTED Task=averimatec_binary fold=3/5 train=756 test=189
+[2026-07-14 06:50:51] CORRECTED Task=averimatec_binary fold=4/5 train=756 test=189
+[2026-07-14 06:51:23] CORRECTED Task=averimatec_binary fold=5/5 train=756 test=189
+[2026-07-14 06:51:55] CORRECTED no_evidence fold=1/5 train=756 test=189
+[2026-07-14 06:52:05] CORRECTED no_evidence fold=2/5 train=756 test=189
+[2026-07-14 06:52:16] CORRECTED no_evidence fold=3/5 train=756 test=189
+[2026-07-14 06:52:27] CORRECTED no_evidence fold=4/5 train=756 test=189
+[2026-07-14 06:52:37] CORRECTED no_evidence fold=5/5 train=756 test=189
+[2026-07-14 06:52:48] Corrected logical run counts: {'feature_extraction': 1, 'main': 90, 'ablation': 50, 'counterfactual': 40, 'total': 181}
+[2026-07-14 06:52:48] Corrected outputs: /home/tahiti/TrustLift/outputs_corrected
+[OK] Corrected experiments finished
+=== Script finished; terminal remains open ===

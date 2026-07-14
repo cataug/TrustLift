@@ -1,0 +1,35 @@
+[QUAL] Project: /home/tahiti/TrustLift
+[QUAL] Output:  /home/tahiti/TrustLift/qualitative_v2
+[QUAL] Reusing cached embeddings; CLIP will not be loaded or recomputed.
+[QUAL] VERITE 3-way qualitative fold 1/5
+[QUAL] VERITE 3-way qualitative fold 2/5
+[QUAL] VERITE 3-way qualitative fold 3/5
+[QUAL] VERITE 3-way qualitative fold 4/5
+[QUAL] VERITE 3-way qualitative fold 5/5
+[QUAL] AVerImaTeC qualitative fold 1/5
+[QUAL] AVerImaTeC qualitative fold 2/5
+[QUAL] AVerImaTeC qualitative fold 3/5
+[QUAL] AVerImaTeC qualitative fold 4/5
+[QUAL] AVerImaTeC qualitative fold 5/5
+[QUAL] Saved case scores: 1946 rows
+[QUAL] Saved /home/tahiti/TrustLift/qualitative_v2/01_averimatec_false_reassurance_atlas.png
+[QUAL] Saved /home/tahiti/TrustLift/qualitative_v2/01_averimatec_false_reassurance_atlas.pdf
+[QUAL] Saved /home/tahiti/TrustLift/qualitative_v2/02_averimatec_caught_vs_missed.png
+[QUAL] Saved /home/tahiti/TrustLift/qualitative_v2/02_averimatec_caught_vs_missed.pdf
+[QUAL] Saved /home/tahiti/TrustLift/qualitative_v2/03_verite_gate_caught_vs_missed.png
+[QUAL] Saved /home/tahiti/TrustLift/qualitative_v2/03_verite_gate_caught_vs_missed.pdf
+[QUAL] Saved /home/tahiti/TrustLift/qualitative_v2/04_verite_counterfactual_probability_shifts.png
+[QUAL] Saved /home/tahiti/TrustLift/qualitative_v2/04_verite_counterfactual_probability_shifts.pdf
+[QUAL] Done. Files:
+/home/tahiti/TrustLift/qualitative_v2/01_averimatec_false_reassurance_atlas.pdf
+/home/tahiti/TrustLift/qualitative_v2/01_averimatec_false_reassurance_atlas.png
+/home/tahiti/TrustLift/qualitative_v2/02_averimatec_caught_vs_missed.pdf
+/home/tahiti/TrustLift/qualitative_v2/02_averimatec_caught_vs_missed.png
+/home/tahiti/TrustLift/qualitative_v2/03_verite_gate_caught_vs_missed.pdf
+/home/tahiti/TrustLift/qualitative_v2/03_verite_gate_caught_vs_missed.png
+/home/tahiti/TrustLift/qualitative_v2/04_verite_counterfactual_probability_shifts.pdf
+/home/tahiti/TrustLift/qualitative_v2/04_verite_counterfactual_probability_shifts.png
+/home/tahiti/TrustLift/qualitative_v2/averimatec_case_scores.csv
+/home/tahiti/TrustLift/qualitative_v2/qualitative_case_scores.csv
+/home/tahiti/TrustLift/qualitative_v2/qualitative_figure_index.csv
+/home/tahiti/TrustLift/qualitative_v2/verite_3way_case_scores.csv

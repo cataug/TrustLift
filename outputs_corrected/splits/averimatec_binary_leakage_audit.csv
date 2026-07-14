@@ -1,0 +1,6 @@
+task,fold,n_train,n_test,group_overlap
+averimatec_binary,0,756,189,0
+averimatec_binary,1,756,189,0
+averimatec_binary,2,756,189,0
+averimatec_binary,3,756,189,0
+averimatec_binary,4,756,189,0

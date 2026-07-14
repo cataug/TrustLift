@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-07-14 07:12:45",
+  "protocol": "TrustLift-CF-Select-v2",
+  "device": "cpu",
+  "threads": 4,
+  "clip_recomputed": false,
+  "run_plan_rows": 180,
+  "logical_counts": {
+    "cf_augmentation": 40,
+    "risk_baseline": 50,
+    "gate_model": 30,
+    "gate_ablation": 40,
+    "averimatec_audit": 20,
+    "total": 180
+  },
+  "verite_split_strategy": "ConnectedComponentGroupedGreedyCV",
+  "averimatec_split_strategy": "ConnectedComponentGroupedGreedyCV",
+  "verite_leakage_audit": {
+    "max_group_overlap": 0,
+    "max_caption_overlap": 0,
+    "max_image_overlap": 0
+  },
+  "averimatec_leakage_audit": {
+    "max_group_overlap": 0,
+    "max_caption_overlap": 0,
+    "max_image_overlap": 0
+  },
+  "all_split_overlaps_zero": true,
+  "gate_target": "false reassurance",
+  "gate_training": "outer-train OOF predictions only",
+  "selection_thresholds": "outer-train OOF risk quantiles only",
+  "counterfactual_donors": "outer-training fold only"
+}

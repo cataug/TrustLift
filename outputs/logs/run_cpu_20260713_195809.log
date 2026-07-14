@@ -1,0 +1,489 @@
+=== TrustLift CPU run ===
+Root: /home/tahiti/TrustLift
+Python: /home/tahiti/Malashin_Projects/.venv_a100/bin/python
+CLIP: /home/tahiti/Forensics/models/clip_vit_base_patch32
+Threads: 4
+Log: /home/tahiti/TrustLift/outputs/logs/run_cpu_20260713_195809.log
+[2026-07-13 19:58:10] Command=preflight root=/home/tahiti/TrustLift device=CPU threads=4
+==============================================================================
+TRUSTLIFT PREFLIGHT
+==============================================================================
+[OK] Project root: /home/tahiti/TrustLift
+[OK] AVerImaTeC manifest: /home/tahiti/TrustLift/manifests/averimatec_manifest.csv
+[OK] VERITE manifest: /home/tahiti/TrustLift/manifests/verite_manifest.csv
+[OK] CLIP model: /home/tahiti/Forensics/models/clip_vit_base_patch32
+[OK] Configured Python: /home/tahiti/Malashin_Projects/.venv_a100/bin/python
+[OK] VERITE VERITE_clip_image_embeddings_ViTL14.npy: /home/tahiti/TrustLift/external/image-text-verification/VERITE/VERITE_clip_image_embeddings_ViTL14.npy
+[OK] VERITE VERITE_clip_text_embeddings_ViTL14.npy: /home/tahiti/TrustLift/external/image-text-verification/VERITE/VERITE_clip_text_embeddings_ViTL14.npy
+[OK] VERITE VERITE.csv: /home/tahiti/TrustLift/external/image-text-verification/VERITE/VERITE.csv
+
+Packages in active Python:
+  numpy: 1.26.4
+  pandas: 2.2.3
+  sklearn: 1.5.2
+  torch: 2.6.0+cu124
+  transformers: 4.46.3
+  PIL: 11.3.0
+
+CPU controls:
+  CUDA_VISIBLE_DEVICES=
+  OMP_NUM_THREADS=4
+  MKL_NUM_THREADS=4
+  OPENBLAS_NUM_THREADS=4
+  NUMEXPR_NUM_THREADS=4
+
+Final preflight status: OK
+[OK] Preflight finished
+[2026-07-13 19:58:13] Command=plan root=/home/tahiti/TrustLift device=CPU threads=4
+[2026-07-13 19:58:13] Saved 181-run plan to /home/tahiti/TrustLift/outputs/run_plan_181.csv
+stage
+ablation              50
+counterfactual        40
+feature_extraction     1
+main                  90
+
+Total: 181
+[OK] 181-run plan created
+[2026-07-13 19:58:14] Command=extract root=/home/tahiti/TrustLift device=CPU threads=4
+[2026-07-13 19:58:17] Loading AVerImaTeC manifest: /home/tahiti/TrustLift/manifests/averimatec_manifest.csv
+[2026-07-13 19:58:17] Labeled multimodal rows: 945
+[2026-07-13 19:58:17] Unique claim-image files to encode: 1392
+[2026-07-13 19:58:17] Loading local CLIP from /home/tahiti/Forensics/models/clip_vit_base_patch32 on CPU
+[2026-07-13 19:58:18] Text embeddings: 8/945
+[2026-07-13 19:58:19] Text embeddings: 16/945
+[2026-07-13 19:58:19] Text embeddings: 24/945
+[2026-07-13 19:58:20] Text embeddings: 32/945
+[2026-07-13 19:58:20] Text embeddings: 40/945
+[2026-07-13 19:58:21] Text embeddings: 48/945
+[2026-07-13 19:58:21] Text embeddings: 56/945
+[2026-07-13 19:58:21] Text embeddings: 64/945
+[2026-07-13 19:58:22] Text embeddings: 72/945
+[2026-07-13 19:58:22] Text embeddings: 80/945
+[2026-07-13 19:58:22] Text embeddings: 88/945
+[2026-07-13 19:58:22] Text embeddings: 96/945
+[2026-07-13 19:58:23] Text embeddings: 104/945
+[2026-07-13 19:58:23] Text embeddings: 112/945
+[2026-07-13 19:58:23] Text embeddings: 120/945
+[2026-07-13 19:58:24] Text embeddings: 128/945
+[2026-07-13 19:58:24] Text embeddings: 136/945
+[2026-07-13 19:58:24] Text embeddings: 144/945
+[2026-07-13 19:58:25] Text embeddings: 152/945
+[2026-07-13 19:58:25] Text embeddings: 160/945
+[2026-07-13 19:58:26] Text embeddings: 168/945
+[2026-07-13 19:58:26] Text embeddings: 176/945
+[2026-07-13 19:58:26] Text embeddings: 184/945
+[2026-07-13 19:58:26] Text embeddings: 192/945
+[2026-07-13 19:58:27] Text embeddings: 200/945
+[2026-07-13 19:58:27] Text embeddings: 208/945
+[2026-07-13 19:58:28] Text embeddings: 216/945
+[2026-07-13 19:58:28] Text embeddings: 224/945
+[2026-07-13 19:58:28] Text embeddings: 232/945
+[2026-07-13 19:58:29] Text embeddings: 240/945
+[2026-07-13 19:58:29] Text embeddings: 248/945
+[2026-07-13 19:58:29] Text embeddings: 256/945
+[2026-07-13 19:58:30] Text embeddings: 264/945
+[2026-07-13 19:58:30] Text embeddings: 272/945
+[2026-07-13 19:58:30] Text embeddings: 280/945
+[2026-07-13 19:58:30] Text embeddings: 288/945
+[2026-07-13 19:58:31] Text embeddings: 296/945
+[2026-07-13 19:58:31] Text embeddings: 304/945
+[2026-07-13 19:58:31] Text embeddings: 312/945
+[2026-07-13 19:58:32] Text embeddings: 320/945
+[2026-07-13 19:58:32] Text embeddings: 328/945
+[2026-07-13 19:58:32] Text embeddings: 336/945
+[2026-07-13 19:58:33] Text embeddings: 344/945
+[2026-07-13 19:58:33] Text embeddings: 352/945
+[2026-07-13 19:58:33] Text embeddings: 360/945
+[2026-07-13 19:58:34] Text embeddings: 368/945
+[2026-07-13 19:58:34] Text embeddings: 376/945
+[2026-07-13 19:58:34] Text embeddings: 384/945
+[2026-07-13 19:58:35] Text embeddings: 392/945
+[2026-07-13 19:58:35] Text embeddings: 400/945
+[2026-07-13 19:58:35] Text embeddings: 408/945
+[2026-07-13 19:58:36] Text embeddings: 416/945
+[2026-07-13 19:58:36] Text embeddings: 424/945
+[2026-07-13 19:58:36] Text embeddings: 432/945
+[2026-07-13 19:58:37] Text embeddings: 440/945
+[2026-07-13 19:58:37] Text embeddings: 448/945
+[2026-07-13 19:58:37] Text embeddings: 456/945
+[2026-07-13 19:58:38] Text embeddings: 464/945
+[2026-07-13 19:58:38] Text embeddings: 472/945
+[2026-07-13 19:58:38] Text embeddings: 480/945
+[2026-07-13 19:58:39] Text embeddings: 488/945
+[2026-07-13 19:58:39] Text embeddings: 496/945
+[2026-07-13 19:58:39] Text embeddings: 504/945
+[2026-07-13 19:58:40] Text embeddings: 512/945
+[2026-07-13 19:58:40] Text embeddings: 520/945
+[2026-07-13 19:58:40] Text embeddings: 528/945
+[2026-07-13 19:58:41] Text embeddings: 536/945
+[2026-07-13 19:58:41] Text embeddings: 544/945
+[2026-07-13 19:58:42] Text embeddings: 552/945
+[2026-07-13 19:58:42] Text embeddings: 560/945
+[2026-07-13 19:58:42] Text embeddings: 568/945
+[2026-07-13 19:58:43] Text embeddings: 576/945
+[2026-07-13 19:58:43] Text embeddings: 584/945
+[2026-07-13 19:58:43] Text embeddings: 592/945
+[2026-07-13 19:58:43] Text embeddings: 600/945
+[2026-07-13 19:58:44] Text embeddings: 608/945
+[2026-07-13 19:58:44] Text embeddings: 616/945
+[2026-07-13 19:58:44] Text embeddings: 624/945
+[2026-07-13 19:58:45] Text embeddings: 632/945
+[2026-07-13 19:58:45] Text embeddings: 640/945
+[2026-07-13 19:58:45] Text embeddings: 648/945
+[2026-07-13 19:58:46] Text embeddings: 656/945
+[2026-07-13 19:58:46] Text embeddings: 664/945
+[2026-07-13 19:58:46] Text embeddings: 672/945
+[2026-07-13 19:58:47] Text embeddings: 680/945
+[2026-07-13 19:58:47] Text embeddings: 688/945
+[2026-07-13 19:58:48] Text embeddings: 696/945
+[2026-07-13 19:58:48] Text embeddings: 704/945
+[2026-07-13 19:58:48] Text embeddings: 712/945
+[2026-07-13 19:58:49] Text embeddings: 720/945
+[2026-07-13 19:58:49] Text embeddings: 728/945
+[2026-07-13 19:58:49] Text embeddings: 736/945
+[2026-07-13 19:58:50] Text embeddings: 744/945
+[2026-07-13 19:58:50] Text embeddings: 752/945
+[2026-07-13 19:58:50] Text embeddings: 760/945
+[2026-07-13 19:58:50] Text embeddings: 768/945
+[2026-07-13 19:58:51] Text embeddings: 776/945
+[2026-07-13 19:58:51] Text embeddings: 784/945
+[2026-07-13 19:58:52] Text embeddings: 792/945
+[2026-07-13 19:58:52] Text embeddings: 800/945
+[2026-07-13 19:58:52] Text embeddings: 808/945
+[2026-07-13 19:58:53] Text embeddings: 816/945
+[2026-07-13 19:58:53] Text embeddings: 824/945
+[2026-07-13 19:58:53] Text embeddings: 832/945
+[2026-07-13 19:58:54] Text embeddings: 840/945
+[2026-07-13 19:58:54] Text embeddings: 848/945
+[2026-07-13 19:58:54] Text embeddings: 856/945
+[2026-07-13 19:58:54] Text embeddings: 864/945
+[2026-07-13 19:58:55] Text embeddings: 872/945
+[2026-07-13 19:58:55] Text embeddings: 880/945
+[2026-07-13 19:58:55] Text embeddings: 888/945
+[2026-07-13 19:58:56] Text embeddings: 896/945
+[2026-07-13 19:58:56] Text embeddings: 904/945
+[2026-07-13 19:58:57] Text embeddings: 912/945
+[2026-07-13 19:58:57] Text embeddings: 920/945
+[2026-07-13 19:58:57] Text embeddings: 928/945
+[2026-07-13 19:58:57] Text embeddings: 936/945
+[2026-07-13 19:58:58] Text embeddings: 944/945
+[2026-07-13 19:58:58] Text embeddings: 945/945
+[2026-07-13 19:58:58] Text embeddings: 8/945
+[2026-07-13 19:58:59] Text embeddings: 16/945
+[2026-07-13 19:59:00] Text embeddings: 24/945
+[2026-07-13 19:59:00] Text embeddings: 32/945
+[2026-07-13 19:59:01] Text embeddings: 40/945
+[2026-07-13 19:59:01] Text embeddings: 48/945
+[2026-07-13 19:59:02] Text embeddings: 56/945
+[2026-07-13 19:59:03] Text embeddings: 64/945
+[2026-07-13 19:59:03] Text embeddings: 72/945
+[2026-07-13 19:59:04] Text embeddings: 80/945
+[2026-07-13 19:59:04] Text embeddings: 88/945
+[2026-07-13 19:59:05] Text embeddings: 96/945
+[2026-07-13 19:59:05] Text embeddings: 104/945
+[2026-07-13 19:59:06] Text embeddings: 112/945
+[2026-07-13 19:59:06] Text embeddings: 120/945
+[2026-07-13 19:59:07] Text embeddings: 128/945
+[2026-07-13 19:59:07] Text embeddings: 136/945
+[2026-07-13 19:59:08] Text embeddings: 144/945
+[2026-07-13 19:59:09] Text embeddings: 152/945
+[2026-07-13 19:59:09] Text embeddings: 160/945
+[2026-07-13 19:59:10] Text embeddings: 168/945
+[2026-07-13 19:59:11] Text embeddings: 176/945
+[2026-07-13 19:59:11] Text embeddings: 184/945
+[2026-07-13 19:59:12] Text embeddings: 192/945
+[2026-07-13 19:59:12] Text embeddings: 200/945
+[2026-07-13 19:59:13] Text embeddings: 208/945
+[2026-07-13 19:59:13] Text embeddings: 216/945
+[2026-07-13 19:59:13] Text embeddings: 224/945
+[2026-07-13 19:59:14] Text embeddings: 232/945
+[2026-07-13 19:59:14] Text embeddings: 240/945
+[2026-07-13 19:59:15] Text embeddings: 248/945
+[2026-07-13 19:59:16] Text embeddings: 256/945
+[2026-07-13 19:59:16] Text embeddings: 264/945
+[2026-07-13 19:59:17] Text embeddings: 272/945
+[2026-07-13 19:59:17] Text embeddings: 280/945
+[2026-07-13 19:59:18] Text embeddings: 288/945
+[2026-07-13 19:59:19] Text embeddings: 296/945
+[2026-07-13 19:59:19] Text embeddings: 304/945
+[2026-07-13 19:59:20] Text embeddings: 312/945
+[2026-07-13 19:59:20] Text embeddings: 320/945
+[2026-07-13 19:59:21] Text embeddings: 328/945
+[2026-07-13 19:59:21] Text embeddings: 336/945
+[2026-07-13 19:59:22] Text embeddings: 344/945
+[2026-07-13 19:59:22] Text embeddings: 352/945
+[2026-07-13 19:59:23] Text embeddings: 360/945
+[2026-07-13 19:59:23] Text embeddings: 368/945
+[2026-07-13 19:59:24] Text embeddings: 376/945
+[2026-07-13 19:59:25] Text embeddings: 384/945
+[2026-07-13 19:59:25] Text embeddings: 392/945
+[2026-07-13 19:59:26] Text embeddings: 400/945
+[2026-07-13 19:59:26] Text embeddings: 408/945
+[2026-07-13 19:59:27] Text embeddings: 416/945
+[2026-07-13 19:59:28] Text embeddings: 424/945
+[2026-07-13 19:59:28] Text embeddings: 432/945
+[2026-07-13 19:59:29] Text embeddings: 440/945
+[2026-07-13 19:59:30] Text embeddings: 448/945
+[2026-07-13 19:59:30] Text embeddings: 456/945
+[2026-07-13 19:59:31] Text embeddings: 464/945
+[2026-07-13 19:59:32] Text embeddings: 472/945
+[2026-07-13 19:59:32] Text embeddings: 480/945
+[2026-07-13 19:59:33] Text embeddings: 488/945
+[2026-07-13 19:59:33] Text embeddings: 496/945
+[2026-07-13 19:59:34] Text embeddings: 504/945
+[2026-07-13 19:59:34] Text embeddings: 512/945
+[2026-07-13 19:59:35] Text embeddings: 520/945
+[2026-07-13 19:59:36] Text embeddings: 528/945
+[2026-07-13 19:59:36] Text embeddings: 536/945
+[2026-07-13 19:59:37] Text embeddings: 544/945
+[2026-07-13 19:59:38] Text embeddings: 552/945
+[2026-07-13 19:59:38] Text embeddings: 560/945
+[2026-07-13 19:59:39] Text embeddings: 568/945
+[2026-07-13 19:59:40] Text embeddings: 576/945
+[2026-07-13 19:59:40] Text embeddings: 584/945
+[2026-07-13 19:59:41] Text embeddings: 592/945
+[2026-07-13 19:59:42] Text embeddings: 600/945
+[2026-07-13 19:59:42] Text embeddings: 608/945
+[2026-07-13 19:59:43] Text embeddings: 616/945
+[2026-07-13 19:59:43] Text embeddings: 624/945
+[2026-07-13 19:59:44] Text embeddings: 632/945
+[2026-07-13 19:59:45] Text embeddings: 640/945
+[2026-07-13 19:59:45] Text embeddings: 648/945
+[2026-07-13 19:59:46] Text embeddings: 656/945
+[2026-07-13 19:59:47] Text embeddings: 664/945
+[2026-07-13 19:59:47] Text embeddings: 672/945
+[2026-07-13 19:59:48] Text embeddings: 680/945
+[2026-07-13 19:59:48] Text embeddings: 688/945
+[2026-07-13 19:59:49] Text embeddings: 696/945
+[2026-07-13 19:59:49] Text embeddings: 704/945
+[2026-07-13 19:59:50] Text embeddings: 712/945
+[2026-07-13 19:59:51] Text embeddings: 720/945
+[2026-07-13 19:59:52] Text embeddings: 728/945
+[2026-07-13 19:59:52] Text embeddings: 736/945
+[2026-07-13 19:59:53] Text embeddings: 744/945
+[2026-07-13 19:59:54] Text embeddings: 752/945
+[2026-07-13 19:59:54] Text embeddings: 760/945
+[2026-07-13 19:59:55] Text embeddings: 768/945
+[2026-07-13 19:59:55] Text embeddings: 776/945
+[2026-07-13 19:59:56] Text embeddings: 784/945
+[2026-07-13 19:59:57] Text embeddings: 792/945
+[2026-07-13 19:59:57] Text embeddings: 800/945
+[2026-07-13 19:59:58] Text embeddings: 808/945
+[2026-07-13 19:59:58] Text embeddings: 816/945
+[2026-07-13 19:59:59] Text embeddings: 824/945
+[2026-07-13 20:00:00] Text embeddings: 832/945
+[2026-07-13 20:00:00] Text embeddings: 840/945
+[2026-07-13 20:00:01] Text embeddings: 848/945
+[2026-07-13 20:00:01] Text embeddings: 856/945
+[2026-07-13 20:00:02] Text embeddings: 864/945
+[2026-07-13 20:00:02] Text embeddings: 872/945
+[2026-07-13 20:00:03] Text embeddings: 880/945
+[2026-07-13 20:00:04] Text embeddings: 888/945
+[2026-07-13 20:00:04] Text embeddings: 896/945
+[2026-07-13 20:00:05] Text embeddings: 904/945
+[2026-07-13 20:00:05] Text embeddings: 912/945
+[2026-07-13 20:00:06] Text embeddings: 920/945
+[2026-07-13 20:00:07] Text embeddings: 928/945
+[2026-07-13 20:00:07] Text embeddings: 936/945
+[2026-07-13 20:00:08] Text embeddings: 944/945
+[2026-07-13 20:00:08] Text embeddings: 945/945
+[2026-07-13 20:00:09] Image embeddings: 8/1392
+[2026-07-13 20:00:11] Image embeddings: 16/1392
+[2026-07-13 20:00:12] Image embeddings: 24/1392
+[2026-07-13 20:00:13] Image embeddings: 32/1392
+[2026-07-13 20:00:14] Image embeddings: 40/1392
+[2026-07-13 20:00:15] Image embeddings: 48/1392
+[2026-07-13 20:00:16] Image embeddings: 56/1392
+[2026-07-13 20:00:17] Image embeddings: 64/1392
+[2026-07-13 20:00:18] Image embeddings: 72/1392
+[2026-07-13 20:00:19] Image embeddings: 80/1392
+[2026-07-13 20:00:20] Image embeddings: 88/1392
+[2026-07-13 20:00:21] Image embeddings: 96/1392
+[2026-07-13 20:00:22] Image embeddings: 104/1392
+[2026-07-13 20:00:23] Image embeddings: 112/1392
+[2026-07-13 20:00:24] Image embeddings: 120/1392
+[2026-07-13 20:00:25] Image embeddings: 128/1392
+[2026-07-13 20:00:27] Image embeddings: 136/1392
+[2026-07-13 20:00:28] Image embeddings: 144/1392
+[2026-07-13 20:00:29] Image embeddings: 152/1392
+[2026-07-13 20:00:30] Image embeddings: 160/1392
+[2026-07-13 20:00:31] Image embeddings: 168/1392
+[2026-07-13 20:00:32] Image embeddings: 176/1392
+[2026-07-13 20:00:33] Image embeddings: 184/1392
+[2026-07-13 20:00:34] Image embeddings: 192/1392
+[2026-07-13 20:00:35] Image embeddings: 200/1392
+[2026-07-13 20:00:36] Image embeddings: 208/1392
+[2026-07-13 20:00:37] Image embeddings: 216/1392
+[2026-07-13 20:00:38] Image embeddings: 224/1392
+[2026-07-13 20:00:39] Image embeddings: 232/1392
+[2026-07-13 20:00:40] Image embeddings: 240/1392
+[2026-07-13 20:00:41] Image embeddings: 248/1392
+[2026-07-13 20:00:42] Image embeddings: 256/1392
+[2026-07-13 20:00:44] Image embeddings: 264/1392
+[2026-07-13 20:00:45] Image embeddings: 272/1392
+[2026-07-13 20:00:46] Image embeddings: 280/1392
+[2026-07-13 20:00:47] Image embeddings: 288/1392
+[2026-07-13 20:00:48] Image embeddings: 296/1392
+[2026-07-13 20:00:49] Image embeddings: 304/1392
+[2026-07-13 20:00:50] Image embeddings: 312/1392
+[2026-07-13 20:00:51] Image embeddings: 320/1392
+[2026-07-13 20:00:52] Image embeddings: 328/1392
+[2026-07-13 20:00:53] Image embeddings: 336/1392
+[2026-07-13 20:00:54] Image embeddings: 344/1392
+[2026-07-13 20:00:55] Image embeddings: 352/1392
+[2026-07-13 20:00:57] Image embeddings: 360/1392
+[2026-07-13 20:00:58] Image embeddings: 368/1392
+[2026-07-13 20:00:59] Image embeddings: 376/1392
+[2026-07-13 20:01:00] Image embeddings: 384/1392
+[2026-07-13 20:01:01] Image embeddings: 392/1392
+[2026-07-13 20:01:02] Image embeddings: 400/1392
+[2026-07-13 20:01:03] Image embeddings: 408/1392
+[2026-07-13 20:01:04] Image embeddings: 416/1392
+[2026-07-13 20:01:05] Image embeddings: 424/1392
+[2026-07-13 20:01:06] Image embeddings: 432/1392
+[2026-07-13 20:01:07] Image embeddings: 440/1392
+[2026-07-13 20:01:08] Image embeddings: 448/1392
+[2026-07-13 20:01:09] Image embeddings: 456/1392
+[2026-07-13 20:01:11] Image embeddings: 464/1392
+[2026-07-13 20:01:12] Image embeddings: 472/1392
+[2026-07-13 20:01:13] Image embeddings: 480/1392
+[2026-07-13 20:01:14] Image embeddings: 488/1392
+[2026-07-13 20:01:15] Image embeddings: 496/1392
+[2026-07-13 20:01:16] Image embeddings: 504/1392
+[2026-07-13 20:01:17] Image embeddings: 512/1392
+[2026-07-13 20:01:18] Image embeddings: 520/1392
+[2026-07-13 20:01:19] Image embeddings: 528/1392
+[2026-07-13 20:01:20] Image embeddings: 536/1392
+[2026-07-13 20:01:21] Image embeddings: 544/1392
+[2026-07-13 20:01:22] Image embeddings: 552/1392
+[2026-07-13 20:01:23] Image embeddings: 560/1392
+[2026-07-13 20:01:25] Image embeddings: 568/1392
+[2026-07-13 20:01:26] Image embeddings: 576/1392
+[2026-07-13 20:01:27] Image embeddings: 584/1392
+[2026-07-13 20:01:28] Image embeddings: 592/1392
+[2026-07-13 20:01:29] Image embeddings: 600/1392
+[2026-07-13 20:01:30] Image embeddings: 608/1392
+[2026-07-13 20:01:31] Image embeddings: 616/1392
+[2026-07-13 20:01:32] Image embeddings: 624/1392
+[2026-07-13 20:01:33] Image embeddings: 632/1392
+[2026-07-13 20:01:34] Image embeddings: 640/1392
+[2026-07-13 20:01:35] Image embeddings: 648/1392
+[2026-07-13 20:01:36] Image embeddings: 656/1392
+[2026-07-13 20:01:38] Image embeddings: 664/1392
+[2026-07-13 20:01:39] Image embeddings: 672/1392
+[2026-07-13 20:01:40] Image embeddings: 680/1392
+[2026-07-13 20:01:41] Image embeddings: 688/1392
+[2026-07-13 20:01:42] Image embeddings: 696/1392
+[2026-07-13 20:01:43] Image embeddings: 704/1392
+[2026-07-13 20:01:44] Image embeddings: 712/1392
+[2026-07-13 20:01:45] Image embeddings: 720/1392
+[2026-07-13 20:01:46] Image embeddings: 728/1392
+[2026-07-13 20:01:47] Image embeddings: 736/1392
+[2026-07-13 20:01:49] Image embeddings: 744/1392
+[2026-07-13 20:01:50] Image embeddings: 752/1392
+[2026-07-13 20:01:51] Image embeddings: 760/1392
+[2026-07-13 20:01:52] Image embeddings: 768/1392
+[2026-07-13 20:01:53] Image embeddings: 776/1392
+[2026-07-13 20:01:54] Image embeddings: 784/1392
+[2026-07-13 20:01:55] Image embeddings: 792/1392
+[2026-07-13 20:01:56] Image embeddings: 800/1392
+[2026-07-13 20:01:57] Image embeddings: 808/1392
+[2026-07-13 20:01:58] Image embeddings: 816/1392
+[2026-07-13 20:01:59] Image embeddings: 824/1392
+[2026-07-13 20:02:00] Image embeddings: 832/1392
+[2026-07-13 20:02:01] Image embeddings: 840/1392
+[2026-07-13 20:02:02] Image embeddings: 848/1392
+[2026-07-13 20:02:03] Image embeddings: 856/1392
+[2026-07-13 20:02:04] Image embeddings: 864/1392
+[2026-07-13 20:02:05] Image embeddings: 872/1392
+[2026-07-13 20:02:06] Image embeddings: 880/1392
+[2026-07-13 20:02:07] Image embeddings: 888/1392
+[2026-07-13 20:02:08] Image embeddings: 896/1392
+[2026-07-13 20:02:09] Image embeddings: 904/1392
+[2026-07-13 20:02:10] Image embeddings: 912/1392
+[2026-07-13 20:02:11] Image embeddings: 920/1392
+[2026-07-13 20:02:12] Image embeddings: 928/1392
+[2026-07-13 20:02:13] Image embeddings: 936/1392
+[2026-07-13 20:02:14] Image embeddings: 944/1392
+[2026-07-13 20:02:15] Image embeddings: 952/1392
+[2026-07-13 20:02:16] Image embeddings: 960/1392
+[2026-07-13 20:02:17] Image embeddings: 968/1392
+[2026-07-13 20:02:18] Image embeddings: 976/1392
+[2026-07-13 20:02:19] Image embeddings: 984/1392
+[2026-07-13 20:02:20] Image embeddings: 992/1392
+[2026-07-13 20:02:21] Image embeddings: 1000/1392
+[2026-07-13 20:02:22] Image embeddings: 1008/1392
+[2026-07-13 20:02:24] Image embeddings: 1016/1392
+[2026-07-13 20:02:25] Image embeddings: 1024/1392
+[2026-07-13 20:02:26] Image embeddings: 1032/1392
+[2026-07-13 20:02:27] Image embeddings: 1040/1392
+[2026-07-13 20:02:28] Image embeddings: 1048/1392
+[2026-07-13 20:02:29] Image embeddings: 1056/1392
+[2026-07-13 20:02:30] Image embeddings: 1064/1392
+[2026-07-13 20:02:31] Image embeddings: 1072/1392
+[2026-07-13 20:02:32] Image embeddings: 1080/1392
+[2026-07-13 20:02:33] Image embeddings: 1088/1392
+[2026-07-13 20:02:34] Image embeddings: 1096/1392
+[2026-07-13 20:02:35] Image embeddings: 1104/1392
+[2026-07-13 20:02:36] Image embeddings: 1112/1392
+[2026-07-13 20:02:37] Image embeddings: 1120/1392
+[2026-07-13 20:02:38] Image embeddings: 1128/1392
+[2026-07-13 20:02:39] Image embeddings: 1136/1392
+[2026-07-13 20:02:40] Image embeddings: 1144/1392
+[2026-07-13 20:02:41] Image embeddings: 1152/1392
+[2026-07-13 20:02:42] Image embeddings: 1160/1392
+[2026-07-13 20:02:43] Image embeddings: 1168/1392
+[2026-07-13 20:02:44] Image embeddings: 1176/1392
+[2026-07-13 20:02:45] Image embeddings: 1184/1392
+[2026-07-13 20:02:46] Image embeddings: 1192/1392
+[2026-07-13 20:02:47] Image embeddings: 1200/1392
+[2026-07-13 20:02:48] Image embeddings: 1208/1392
+[2026-07-13 20:02:49] Image embeddings: 1216/1392
+[2026-07-13 20:02:50] Image embeddings: 1224/1392
+[2026-07-13 20:02:51] Image embeddings: 1232/1392
+[2026-07-13 20:02:52] Image embeddings: 1240/1392
+[2026-07-13 20:02:53] Image embeddings: 1248/1392
+[2026-07-13 20:02:54] Image embeddings: 1256/1392
+[2026-07-13 20:02:55] Image embeddings: 1264/1392
+[2026-07-13 20:02:56] Image embeddings: 1272/1392
+[2026-07-13 20:02:57] Image embeddings: 1280/1392
+[2026-07-13 20:02:58] Image embeddings: 1288/1392
+[2026-07-13 20:02:59] Image embeddings: 1296/1392
+[2026-07-13 20:03:00] Image embeddings: 1304/1392
+[2026-07-13 20:03:01] Image embeddings: 1312/1392
+[2026-07-13 20:03:03] Image embeddings: 1320/1392
+[2026-07-13 20:03:04] Image embeddings: 1328/1392
+[2026-07-13 20:03:05] Image embeddings: 1336/1392
+[2026-07-13 20:03:06] Image embeddings: 1344/1392
+[2026-07-13 20:03:07] Image embeddings: 1352/1392
+[2026-07-13 20:03:08] Image embeddings: 1360/1392
+[2026-07-13 20:03:09] Image embeddings: 1368/1392
+[2026-07-13 20:03:10] Image embeddings: 1376/1392
+[2026-07-13 20:03:11] Image embeddings: 1384/1392
+[2026-07-13 20:03:12] Image embeddings: 1392/1392
+[2026-07-13 20:03:13] Saved AVerImaTeC CLIP cache: /home/tahiti/TrustLift/cache/averimatec_clip_vitb32_cpu.npz
+[2026-07-13 20:03:13] Valid multimodal rows: 945/945
+[OK] Feature cache ready
+[2026-07-13 20:03:14] Command=run root=/home/tahiti/TrustLift device=CPU threads=4
+[2026-07-13 20:03:14] Saved 181-run plan to /home/tahiti/TrustLift/outputs/run_plan_181.csv
+[2026-07-13 20:03:15] Task=verite_3way fold=1/5 train=798 test=203
+[2026-07-13 20:03:16] Task=verite_3way fold=2/5 train=806 test=195
+[2026-07-13 20:03:18] Task=verite_3way fold=3/5 train=807 test=194
+[2026-07-13 20:03:20] Task=verite_3way fold=4/5 train=797 test=204
+[2026-07-13 20:03:21] Task=verite_3way fold=5/5 train=796 test=205
+[2026-07-13 20:03:23] Task=verite_binary fold=1/5 train=798 test=203
+[2026-07-13 20:03:24] Task=verite_binary fold=2/5 train=800 test=201
+[2026-07-13 20:03:25] Task=verite_binary fold=3/5 train=807 test=194
+[2026-07-13 20:03:26] Task=verite_binary fold=4/5 train=807 test=194
+[2026-07-13 20:03:27] Task=verite_binary fold=5/5 train=792 test=209
+[2026-07-13 20:03:28] Task=averimatec_binary fold=1/5 train=758 test=187
+[2026-07-13 20:03:29] Task=averimatec_binary fold=2/5 train=757 test=188
+[2026-07-13 20:03:30] Task=averimatec_binary fold=3/5 train=757 test=188
+[2026-07-13 20:03:31] Task=averimatec_binary fold=4/5 train=755 test=190
+[2026-07-13 20:03:32] Task=averimatec_binary fold=5/5 train=753 test=192
+[2026-07-13 20:03:35] Logical run counts: {'feature_extraction': 1, 'main': 90, 'ablation': 50, 'counterfactual': 40, 'total': 181}
+[2026-07-13 20:03:35] Saved main summary: /home/tahiti/TrustLift/outputs/main_summary.csv
+[2026-07-13 20:03:35] Saved ablation summary: /home/tahiti/TrustLift/outputs/ablation_summary.csv
+[2026-07-13 20:03:35] Saved counterfactual summary: /home/tahiti/TrustLift/outputs/counterfactual_summary.csv
+[OK] Experiments finished
+=== Script finished; terminal remains open ===

@@ -1,0 +1,266 @@
+{
+  "created_at": "2026-07-14 06:52:48",
+  "all_split_overlaps_zero": true,
+  "split_checks": {
+    "averimatec_binary_leakage_audit": {
+      "max_group_overlap": 0,
+      "max_caption_overlap": 0,
+      "max_image_overlap": 0
+    },
+    "verite_3way_leakage_audit": {
+      "max_group_overlap": 0,
+      "max_caption_overlap": 0,
+      "max_image_overlap": 0
+    },
+    "verite_binary_leakage_audit": {
+      "max_group_overlap": 0,
+      "max_caption_overlap": 0,
+      "max_image_overlap": 0
+    }
+  },
+  "prediction_checks": [
+    {
+      "task": "averimatec_binary",
+      "method": "early_fusion",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 853,
+        "1": 92
+      }
+    },
+    {
+      "task": "averimatec_binary",
+      "method": "image_only",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 861,
+        "1": 84
+      }
+    },
+    {
+      "task": "averimatec_binary",
+      "method": "majority",
+      "predicted_classes": [
+        0
+      ],
+      "prediction_distribution": {
+        "0": 945
+      }
+    },
+    {
+      "task": "averimatec_binary",
+      "method": "similarity_only",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 870,
+        "1": 75
+      }
+    },
+    {
+      "task": "averimatec_binary",
+      "method": "text_only",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 879,
+        "1": 66
+      }
+    },
+    {
+      "task": "averimatec_binary",
+      "method": "trustlift",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 879,
+        "1": 66
+      }
+    },
+    {
+      "task": "verite_3way",
+      "method": "early_fusion",
+      "predicted_classes": [
+        0,
+        1,
+        2
+      ],
+      "prediction_distribution": {
+        "0": 303,
+        "1": 365,
+        "2": 333
+      }
+    },
+    {
+      "task": "verite_3way",
+      "method": "image_only",
+      "predicted_classes": [
+        0,
+        1,
+        2
+      ],
+      "prediction_distribution": {
+        "0": 271,
+        "1": 275,
+        "2": 455
+      }
+    },
+    {
+      "task": "verite_3way",
+      "method": "majority",
+      "predicted_classes": [
+        0
+      ],
+      "prediction_distribution": {
+        "0": 1001
+      }
+    },
+    {
+      "task": "verite_3way",
+      "method": "similarity_only",
+      "predicted_classes": [
+        0,
+        1,
+        2
+      ],
+      "prediction_distribution": {
+        "0": 396,
+        "1": 245,
+        "2": 360
+      }
+    },
+    {
+      "task": "verite_3way",
+      "method": "text_only",
+      "predicted_classes": [
+        0,
+        1,
+        2
+      ],
+      "prediction_distribution": {
+        "0": 571,
+        "1": 418,
+        "2": 12
+      }
+    },
+    {
+      "task": "verite_3way",
+      "method": "trustlift",
+      "predicted_classes": [
+        0,
+        1,
+        2
+      ],
+      "prediction_distribution": {
+        "0": 362,
+        "1": 384,
+        "2": 255
+      }
+    },
+    {
+      "task": "verite_binary",
+      "method": "early_fusion",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 347,
+        "1": 654
+      }
+    },
+    {
+      "task": "verite_binary",
+      "method": "image_only",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 391,
+        "1": 610
+      }
+    },
+    {
+      "task": "verite_binary",
+      "method": "majority",
+      "predicted_classes": [
+        1
+      ],
+      "prediction_distribution": {
+        "1": 1001
+      }
+    },
+    {
+      "task": "verite_binary",
+      "method": "similarity_only",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 434,
+        "1": 567
+      }
+    },
+    {
+      "task": "verite_binary",
+      "method": "text_only",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 366,
+        "1": 635
+      }
+    },
+    {
+      "task": "verite_binary",
+      "method": "trustlift",
+      "predicted_classes": [
+        0,
+        1
+      ],
+      "prediction_distribution": {
+        "0": 339,
+        "1": 662
+      }
+    }
+  ],
+  "lift_ablation_checks": [
+    {
+      "task": "averimatec_binary",
+      "mean_macro_f1_difference_full_minus_no_lift": 8.478269404761374e-05,
+      "max_absolute_fold_difference": 0.0071953509453510645
+    },
+    {
+      "task": "verite_3way",
+      "mean_macro_f1_difference_full_minus_no_lift": -0.0019399746483186099,
+      "max_absolute_fold_difference": 0.018375986062881378
+    },
+    {
+      "task": "verite_binary",
+      "mean_macro_f1_difference_full_minus_no_lift": 0.004359008457215219,
+      "max_absolute_fold_difference": 0.03151557612239342
+    }
+  ],
+  "notes": [
+    "VERITE folds use connected components over shared captions and images.",
+    "Binary decisions use thresholds selected only from outer-training OOF predictions.",
+    "Harmful-lift metrics are reported only for Early Fusion and TrustLift.",
+    "Counterfactual test images are drawn only from the corresponding outer-training fold."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "created_at": "2026-07-14 06:47:17",
+  "protocol_version": "corrected_v2",
+  "seed": 42,
+  "folds": 5,
+  "inner_folds": 3,
+  "device": "cpu",
+  "tasks": {
+    "verite_3way": {
+      "task": "verite_3way",
+      "dataset": "VERITE",
+      "rows": 1001,
+      "class_distribution": {
+        "0": 338,
+        "1": 338,
+        "2": 325
+      },
+      "split_strategy": "ConnectedComponentGroupedGreedyCV",
+      "leakage_audit": {
+        "max_group_overlap": 0,
+        "max_caption_overlap": 0,
+        "max_image_overlap": 0
+      },
+      "feature_dimensions": {
+        "text": 768,
+        "image": 768,
+        "similarity": 4,
+        "multi": 3073
+      },
+      "connected_components": {
+        "rows": 1001,
+        "components": 337,
+        "largest_component": 6,
+        "singleton_components": 0,
+        "duplicate_caption_rows": 326,
+        "duplicate_image_rows": 338
+      }
+    },
+    "verite_binary": {
+      "task": "verite_binary",
+      "dataset": "VERITE",
+      "rows": 1001,
+      "class_distribution": {
+        "0": 338,
+        "1": 663
+      },
+      "split_strategy": "ConnectedComponentGroupedGreedyCV",
+      "leakage_audit": {
+        "max_group_overlap": 0,
+        "max_caption_overlap": 0,
+        "max_image_overlap": 0
+      },
+      "feature_dimensions": {
+        "text": 768,
+        "image": 768,
+        "similarity": 4,
+        "multi": 3073
+      },
+      "connected_components": {
+        "rows": 1001,
+        "components": 337,
+        "largest_component": 6,
+        "singleton_components": 0,
+        "duplicate_caption_rows": 326,
+        "duplicate_image_rows": 338
+      }
+    },
+    "averimatec_binary": {
+      "task": "averimatec_binary",
+      "dataset": "AVerImaTeC",
+      "rows": 945,
+      "class_distribution": {
+        "0": 897,
+        "1": 48
+      },
+      "split_strategy": "ConnectedComponentGroupedGreedyCV",
+      "leakage_audit": {
+        "max_group_overlap": 0,
+        "max_caption_overlap": 0,
+        "max_image_overlap": 0
+      },
+      "feature_dimensions": {
+        "text": 2050,
+        "image": 512,
+        "similarity": 6,
+        "multi": 4612
+      }
+    }
+  }
+}

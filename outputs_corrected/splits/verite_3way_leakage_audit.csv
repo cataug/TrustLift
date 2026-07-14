@@ -1,0 +1,6 @@
+task,fold,n_train,n_test,group_overlap,caption_overlap,image_overlap
+verite_3way,0,800,201,0,0,0
+verite_3way,1,802,199,0,0,0
+verite_3way,2,800,201,0,0,0
+verite_3way,3,800,201,0,0,0
+verite_3way,4,802,199,0,0,0

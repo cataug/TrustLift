@@ -1,0 +1,22 @@
+[2026-07-14 07:06:21] Command=preflight root=/home/tahiti/TrustLift device=CPU threads=4 protocol=TrustLift-CF-Select-v2
+==============================================================================
+TRUSTLIFT V2 PREFLIGHT
+==============================================================================
+[OK] Project root: /home/tahiti/TrustLift
+[OK] AVerImaTeC manifest: /home/tahiti/TrustLift/manifests/averimatec_manifest.csv
+[OK] VERITE manifest: /home/tahiti/TrustLift/manifests/verite_manifest.csv
+[OK] AVerImaTeC CLIP cache: /home/tahiti/TrustLift/cache/averimatec_clip_vitb32_cpu.npz
+[OK] VERITE image embeddings: /home/tahiti/TrustLift/external/image-text-verification/VERITE/VERITE_clip_image_embeddings_ViTL14.npy
+[OK] VERITE text embeddings: /home/tahiti/TrustLift/external/image-text-verification/VERITE/VERITE_clip_text_embeddings_ViTL14.npy
+[OK] Corrected dependency: /home/tahiti/TrustLift/src/trustlift_pipeline_corrected.py
+
+Protocol:
+  CLIP extraction: reused from existing cache
+  Device: CPU only
+  Threads: 4
+  Outer folds: 5
+  Inner folds: 3
+  Gate target: false reassurance only
+  Selection thresholds: training OOF only
+
+Final preflight status: OK
